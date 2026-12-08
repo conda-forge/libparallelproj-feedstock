@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.0.0"
+  version: "3.1.0"
   build_number: 0
   python_min: "3.12"
 
@@ -11,7 +11,7 @@ recipe:
 
 source:
   url: https://github.com/KUL-recon-lab/libparallelproj/archive/v${{ version }}.tar.gz
-  sha256: 01761a71aba27d245131d7cea8c016345f746295440d57adc25546e70235b47b
+  sha256: edca17f953288fe35fe6dc3e6d9e733cddf25c34ce348a2cfa22bd66927ea86c
 
 build:
   number: ${{ build_number }}
